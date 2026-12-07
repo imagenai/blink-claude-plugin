@@ -1,0 +1,15 @@
+{
+  "name": "imagen",
+  "description": "Imagen's plugins for Claude.",
+  "owner": {
+    "name": "Imagen",
+    "email": "support@imagen-ai.com"
+  },
+  "plugins": [
+    {
+      "name": "blink-by-imagen",
+      "source": "./",
+      "description": "Lets Claude make albums, pick the keepers and edit photos in the Blink app on this computer."
+    }
+  ]
+}

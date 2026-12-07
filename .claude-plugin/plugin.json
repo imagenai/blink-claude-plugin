@@ -1,0 +1,29 @@
+{
+  "name": "blink-by-imagen",
+  "displayName": "Blink by Imagen",
+  "version": "1.0.0",
+  "description": "Lets Claude make albums, pick the keepers and edit photos in the Blink app on this computer.",
+  "author": {
+    "name": "Imagen",
+    "email": "support@imagen-ai.com",
+    "url": "https://imagen-ai.com"
+  },
+  "homepage": "https://hiblink.com",
+  "repository": "https://github.com/imagenai/blink-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "photos",
+    "photo editing",
+    "culling",
+    "albums",
+    "lightroom",
+    "photography"
+  ],
+  "icon": "./icon.png",
+  "supportUrl": "https://support.imagen-ai.com",
+  "privacyPolicyUrl": "https://imagen-ai.com/privacy-policy/",
+  "termsOfServiceUrl": "https://imagen-ai.com/terms-of-use/",
+  "network": {
+    "hosts": []
+  }
+}
