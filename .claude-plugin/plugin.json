@@ -1,6 +1,6 @@
 {
   "name": "blink-by-imagen",
-  "displayName": "Blink by Imagen",
+  "displayName": "Blink by Imagen (desktop app)",
   "version": "1.0.0",
   "description": "Lets Claude make albums, pick the keepers and edit photos in the Blink app on this computer.",
   "author": {
