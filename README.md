@@ -14,7 +14,8 @@ Blink is a photo app by Imagen for Mac and Windows. It makes albums from your ph
 In Claude Code:
 
 ```
-/plugin install blink-by-imagen --marketplace imagenai/blink-claude-plugin
+/plugin marketplace add imagenai/blink-claude-plugin
+/plugin install blink-by-imagen@imagen
 ```
 
 Blink has to be open while Claude uses it. The plugin never starts Blink on its own.
