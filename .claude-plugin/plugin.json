@@ -19,11 +19,8 @@
     "lightroom",
     "photography"
   ],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "supportUrl": "https://support.imagen-ai.com",
   "privacyPolicyUrl": "https://imagen-ai.com/privacy-policy/",
-  "termsOfServiceUrl": "https://imagen-ai.com/terms-of-use/",
-  "network": {
-    "hosts": []
-  }
+  "termsOfServiceUrl": "https://imagen-ai.com/terms-of-use/"
 }
