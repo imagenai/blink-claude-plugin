@@ -1,4 +1,4 @@
-# Blink by Imagen for Claude
+# Blink by Imagen (desktop app) for Claude
 
 Blink is a photo app by Imagen for Mac and Windows. It makes albums from your photos, picks the keepers and edits them in your style. This plugin lets Claude Code and Cowork use the Blink app on your computer: make an album from a memory card or a folder, cull it, change its look, mask and export, while you watch it happen in Blink.
 
@@ -14,7 +14,8 @@ Blink is a photo app by Imagen for Mac and Windows. It makes albums from your ph
 In Claude Code:
 
 ```
-/plugin install blink-by-imagen --marketplace imagenai/blink-claude-plugin
+/plugin marketplace add imagenai/blink-claude-plugin
+/plugin install blink-by-imagen@imagen
 ```
 
 Blink has to be open while Claude uses it. The plugin never starts Blink on its own.
